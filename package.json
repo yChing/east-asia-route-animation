@@ -1,0 +1,16 @@
+{
+  "name": "east-asia-route-animation",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "render": "node render-4k.mjs",
+    "render:zh": "node render-4k.mjs zh-TW",
+    "render:en": "node render-4k.mjs en",
+    "render:ja": "node render-4k.mjs ja",
+    "render:ko": "node render-4k.mjs ko"
+  },
+  "devDependencies": {
+    "playwright": "^1.62.1"
+  }
+}

@@ -1,0 +1,12 @@
+.DS_Store
+node_modules/
+render/
+*.mov
+*.zip
+flight-timing-contact.png
+preview-shanghai-stylized.png
+preview-tip-anchor.png
+shanghai-airports-corrected.png
+text-outline-softened.png
+timing-matched-arrivals.png
+timing-matched-departures.png
