@@ -23,6 +23,10 @@
           <feGaussianBlur stdDeviation="14" result="blur"/>
           <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
         </filter>
+        <filter id="plane-glow" x="-45%" y="-45%" width="190%" height="190%">
+          <feGaussianBlur stdDeviation="2.5" result="blur"/>
+          <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+        </filter>
         <linearGradient id="taipei-pin" x1="0" y1="0" x2="0" y2="1">
           <stop offset="0" stop-color="#ffe36e"/>
           <stop offset="1" stop-color="#ffb8ad"/>
@@ -35,8 +39,9 @@
           <path d="M0-44c-22 0-40 18-40 40 0 30 40 68 40 68S40 26 40-4c0-22-18-40-40-40Z" fill="url(#taipei-pin)" stroke="#fff" stroke-width="4"/>
           <circle cy="-5" r="14" fill="#244e65" stroke="#fff" stroke-width="3"/>
         </symbol>
-        <symbol id="plane" viewBox="-38 -38 76 76">
-          <path d="M-7-4-28-17l-8 5 20 18-2 12-10 7 2 4 16-5 9 16 5-2-3-18 17-15c5-5 8-12 5-15-3-3-10 0-15 5L-7-4Z" fill="#fff"/>
+        <symbol id="plane" viewBox="-40 -40 80 80">
+          <!-- Original top-down silhouette, oriented toward +X for path rotation. -->
+          <path d="M38 0C36-4 33-6 28-7L8-10-4-33Q-6-36-9-35L-14-33-10-8-25-5-33-14H-38L-35 0-38 14H-33L-25 5-10 8-14 33-9 35Q-6 36-4 33L8 10 28 7C33 6 36 4 38 0Z" fill="#fff"/>
         </symbol>
       </defs>
       <g id="camera">

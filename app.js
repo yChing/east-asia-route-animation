@@ -55,7 +55,7 @@
     const lift = Math.min(300, Math.abs(dx) * .15 + Math.abs(dy) * .06);
     const d = `M${sx},${sy} C${sx + dx*.30},${sy + dy*.26-lift} ${sx + dx*.72},${sy + dy*.72-lift} ${ex},${ey}`;
     const path = svg('path', { class: 'route', d });
-    const plane = svg('use', { href: '#plane', class: 'plane', width: 76, height: 76, x: -38, y: -38 });
+    const plane = svg('use', { href: '#plane', class: 'plane', width: 66, height: 66, x: -33, y: -33 });
     routeLayer.append(path, plane);
     const length = path.getTotalLength();
     const startTime = DEPARTURE_START + index * DEPARTURE_GAP;

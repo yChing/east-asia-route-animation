@@ -8,7 +8,7 @@ body { font-family: "Noto Sans TC", "PingFang TC", "Hiragino Sans", "Apple SD Go
 .land { fill: #315f78; fill-opacity: .5; stroke: #a9b7bc; stroke-opacity: .42; stroke-width: 2; stroke-linejoin: round; fill-rule: evenodd; }
 .land-hatch { fill: url(#ocean-lines); fill-rule: evenodd; pointer-events: none; }
 .route { fill: none; stroke: #fff; stroke-width: 4.5; stroke-linecap: round; opacity: .9; }
-.plane { filter: url(#soft-glow); }
+.plane { filter: url(#plane-glow); }
 .city { opacity: 0; }
 .city .pulse { fill: none; stroke: #e8f1f4; stroke-width: 5; opacity: 0; vector-effect: non-scaling-stroke; }
 .city.taipei .pulse { stroke: #ffe1a8; }
